@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Addition Calculator</title>
+</head>
+
+<body>
+<center>
+
+<div style="background-color: yellow; width:400px; padding:20px;">
+
+    <h1><b>CALCULATOR</b></h1>
+
+    <input type="number" id="num1" placeholder="First number">
+    <br><br>
+
+    <input type="number" id="num2" placeholder="Second number">
+    <br><br>
+
+    <button onclick="addNumbers()">Add</button>
+    <button onclick="subtractNumbers()">Subtract</button>
+    <button onclick="multiplyNumbers()">Multiply</button>
+
+    <h2 id="result"></h2>
+
+</div>
+
+<script>
+function addNumbers() {
+    let a = Number(document.getElementById("num1").value);
+    let b = Number(document.getElementById("num2").value);
+    document.getElementById("result").innerHTML = "Result = " + (a+b);
+}
+
+function subtractNumbers() {
+    let a = Number(document.getElementById("num1").value);
+    let b = Number(document.getElementById("num2").value);
+    document.getElementById("result").innerHTML = "Result = " + (a-b);
+}
+
+function multiplyNumbers() {
+    let a = Number(document.getElementById("num1").value);
+    let b = Number(document.getElementById("num2").value);
+    document.getElementById("result").innerHTML = "Result = " + (a*b);
+}
+</script>
+
+</center>
+</body>
+</html>
